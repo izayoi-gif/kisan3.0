@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>入力時間測定サイト</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site">
+    <h1>入力時間測定サイト</h1>
+    <p class="instructions">
+      解答開始ボタンを押してから始めてください<br>
+      次の式を解きなさい
+    </p>
+
+    <section class="question-list" aria-label="計算問題">
+      <div class="question-row">
+        <div class="equation" aria-label="第1問"></div>
+        <label class="answer-area"><span>解答欄</span><input class="answer" type="number" inputmode="numeric" aria-label="第1問の答え" disabled></label>
+        <p class="feedback" aria-live="polite"></p>
+      </div>
+      <div class="question-row">
+        <div class="equation" aria-label="第2問"></div>
+        <label class="answer-area"><span>解答欄</span><input class="answer" type="number" inputmode="numeric" aria-label="第2問の答え" disabled></label>
+        <p class="feedback" aria-live="polite"></p>
+      </div>
+      <div class="question-row">
+        <div class="equation" aria-label="第3問"></div>
+        <label class="answer-area"><span>解答欄</span><input class="answer" type="number" inputmode="numeric" aria-label="第3問の答え" disabled></label>
+        <p class="feedback" aria-live="polite"></p>
+      </div>
+      <div class="question-row">
+        <div class="equation" aria-label="第4問"></div>
+        <label class="answer-area"><span>解答欄</span><input class="answer" type="number" inputmode="numeric" aria-label="第4問の答え" disabled></label>
+        <p class="feedback" aria-live="polite"></p>
+      </div>
+      <div class="question-row">
+        <div class="equation" aria-label="第5問"></div>
+        <label class="answer-area"><span>解答欄</span><input class="answer" type="number" inputmode="numeric" aria-label="第5問の答え" disabled></label>
+        <p class="feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <div class="buttons">
+      <button id="startButton" type="button">入力開始</button>
+      <button id="submitButton" type="button" disabled>解答</button>
+    </div>
+
+    <section class="result-area" aria-live="polite">
+      <p class="result-title">解答にかかった時間</p>
+      <output id="timeResult">00:00.0</output>
+      <p id="scoreResult" class="score">入力開始を押すと計測が始まります。</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
